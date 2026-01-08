@@ -1,0 +1,5 @@
+{
+  "name": "AI Study Notes Generator",
+  "description": "An intelligent study companion that generates exam-oriented notes, visuals, and provides a helpful tutor chatbot. Supports custom inputs and multiple formats.",
+  "requestFramePermissions": []
+}
